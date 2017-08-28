@@ -7,5 +7,8 @@ solving issue #24:
 * http://blog.angular-university.io/angular-2-firebase/
 
 
+`angular life cycle`
+* http://onehungrymind.com/notes-on-angularjs-scope-life-cycle/
+
 `chaining changes into child component angular 2`
 * https://stackoverflow.com/questions/43832941/angular-2-smart-dumb-and-deeply-nested-component-communication
