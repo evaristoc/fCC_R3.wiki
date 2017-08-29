@@ -8,6 +8,7 @@ solving issue #24:
 
 eslint with visual studio (someone adviced me at Chingu):
 > vscode -> extensions -> install eslint -> add an eslint config to your projects like this https://github.com/Kornil/simple-react-app check `devDeps` inside `package.json` and `.eslintrc`
+> https://www.sitepoint.com/comparison-javascript-linting-tools/ this is an excellent article comparing all the linters, I prefer ESLint cause it's configurable, supports JSX and has a ton of different style guides
 
 `angular firebase`
 * http://onehungrymind.com/realtime-reactive-interfaces-angular-firebase/
