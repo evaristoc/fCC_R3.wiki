@@ -6,6 +6,8 @@ solving issue #24:
 * https://www.youtube.com/channel/UCP4bf6IHJJQehibu6ai__cg
 * http://blog.angular-university.io/angular-2-firebase/
 
+eslint with visual studio (someone adviced me at Chingu):
+> vscode -> extensions -> install eslint -> add an eslint config to your projects like this https://github.com/Kornil/simple-react-app check `devDeps` inside `package.json` and `.eslintrc`
 
 `angular firebase`
 * http://onehungrymind.com/realtime-reactive-interfaces-angular-firebase/
