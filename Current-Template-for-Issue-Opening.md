@@ -9,6 +9,10 @@
 
 ## Possible Solutions
 * (...)
+
+## Milestones
+- [ ] (...)
+
 ---
 
 ### Warnings and Notes:
