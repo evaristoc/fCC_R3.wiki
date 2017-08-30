@@ -13,6 +13,7 @@ eslint with visual studio (someone adviced me at Chingu):
 `angular firebase`
 * http://onehungrymind.com/realtime-reactive-interfaces-angular-firebase/
 * https://www.firebase.com/docs/web/libraries/angular/api.html
+* https://github.com/FabioAntunes/angular2-firebase-todo/blob/master/src/app/app.component.ts
 
 `chaining changes into child component angular 2`
 * https://stackoverflow.com/questions/43832941/angular-2-smart-dumb-and-deeply-nested-component-communication
