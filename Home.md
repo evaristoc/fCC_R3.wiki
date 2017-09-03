@@ -17,6 +17,7 @@ eslint with visual studio (someone adviced me at Chingu):
 
 `modals angular`
 * http://blog.brecht.io/Modals-in-angular2/
+* http://jasonwatmore.com/post/2017/01/24/angular-2-custom-modal-window-dialog-box
 
 `chaining changes into child component angular 2`
 * https://stackoverflow.com/questions/43832941/angular-2-smart-dumb-and-deeply-nested-component-communication
