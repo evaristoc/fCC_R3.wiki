@@ -11,10 +11,12 @@ eslint with visual studio (someone adviced me at Chingu):
 * https://www.youtube.com/channel/UC3cEGKhg3OERn-ihVsJcb7A
 * https://www.youtube.com/channel/UCP4bf6IHJJQehibu6ai__cg
 * http://blog.angular-university.io/angular-2-firebase/
-
 * http://onehungrymind.com/realtime-reactive-interfaces-angular-firebase/
 * https://www.firebase.com/docs/web/libraries/angular/api.html
 * https://github.com/FabioAntunes/angular2-firebase-todo/blob/master/src/app/app.component.ts
+
+`modals angular`
+* http://blog.brecht.io/Modals-in-angular2/
 
 `chaining changes into child component angular 2`
 * https://stackoverflow.com/questions/43832941/angular-2-smart-dumb-and-deeply-nested-component-communication
