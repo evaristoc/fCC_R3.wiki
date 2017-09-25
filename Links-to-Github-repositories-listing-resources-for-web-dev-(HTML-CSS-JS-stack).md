@@ -36,18 +36,27 @@ Shortlisted from a search under "list resources" (gave 2100+ entries):
 * https://github.com/Siddharth11/Colorful
 * https://github.com/gauravmehla/Developers-Arsenal-2017
 * https://github.com/dargaCode/WebDevStudyResources
+* https://github.com/rajikaimal/awesome-express
 * https://github.com/chinjon/coding-resources
+* https://github.com/maidoesthings/resources
 * https://github.com/daylerees/laravel-resources
 * https://github.com/ServerlessHeroes/serverless-resources
 * https://github.com/gregjw/ui-ux
+* https://github.com/ligurio/free-software-testing-books
+* https://github.com/jmcunningham/AngularJS2-Learning
+* https://github.com/ericdouglas/ES6-Learning
+* https://github.com/ziadoz/awesome-php
+* https://github.com/rafaelducati/Resources
+* https://github.com/candelibas/awesome-ionic
+* https://github.com/JamesLavin/my_tech_resources
+[pag. 15]
 
 Interviews and Learn Programming:
 * https://github.com/davidhampgonsalves/interview-resources
 * https://github.com/ahmadnassri/awesome-startup-resources
 * https://github.com/Michael0x2a/curated-programming-resources
-* https://github.com/maidoesthings/resources
 * https://github.com/lnishan/awesome-competitive-programming
-* https://github.com/rajikaimal/awesome-express
+* https://github.com/carpedm20/awesome-hacking
 
 Personal interest...:
 * https://github.com/briatte/awesome-network-analysis
@@ -61,3 +70,9 @@ Personal interest...:
 * https://github.com/shashankg7/Deep-Learning-for-NLP-Resources
 * https://github.com/kjw0612/awesome-deep-vision
 * https://github.com/woop/awesome-quantified-self
+* https://github.com/humiaozuzu/awesome-flask
+* https://github.com/RichardLitt/endangered-languages
+* https://github.com/hng/tech-coops
+* https://github.com/awkward/awesome-netherlands-events
+* https://github.com/fdivrp/awesome-reversing
+* https://github.com/kiloreux/awesome-robotics
