@@ -116,3 +116,4 @@ Mining Github:
 * https://speakerdeck.com/gousiosg/mining-github-for-fun-and-profit
 * https://www.safaribooksonline.com/library/view/mining-the-social/9781449368180/ch07.html
 * https://www.novoda.com/blog/github-data-mining-101/
+* https://www.darknet.org.uk/2017/08/gitminer-advanced-tool-mining-github/
