@@ -49,7 +49,20 @@ Shortlisted from a search under "list resources" (gave 2200+ entries):
 * https://github.com/rafaelducati/Resources
 * https://github.com/candelibas/awesome-ionic
 * https://github.com/JamesLavin/my_tech_resources
-* [pag. 15]
+* https://github.com/sindresorhus/awesome
+* https://github.com/dypsilon/frontend-dev-bookmarks
+* https://github.com/fcambus/nginx-resources
+* https://github.com/neutraltone/awesome-stock-resources
+* https://github.com/viatsko/awesome-vscode
+* https://github.com/Kavex/GameDev-Resources
+* https://github.com/gloparco/Master-List-of-HTML5-JS-CSS-Resources
+* https://github.com/alemangui/web-audio-resources
+* https://github.com/paragonie/awesome-appsec
+* https://github.com/agrim123/reading-material
+* https://github.com/RyanNielson/awesome-unity
+* https://github.com/a0viedo/demystifying-js-engines
+* https://github.com/brunopulis/awesome-a11y
+* [pag 18]
 
 Interviews and Learn Programming:
 * https://github.com/davidhampgonsalves/interview-resources
@@ -57,6 +70,21 @@ Interviews and Learn Programming:
 * https://github.com/Michael0x2a/curated-programming-resources
 * https://github.com/lnishan/awesome-competitive-programming
 * https://github.com/carpedm20/awesome-hacking
+* https://github.com/Ladies-Storm-Hackathons/Resources
+* https://github.com/lukasz-madon/awesome-remote-job
+* https://github.com/learn-anything/books
+* https://github.com/kgryte/awesome-peer-to-peer
+* https://github.com/kahun/awesome-sysadmin
+* https://github.com/CCSF-Coders/learning-resources
+* https://github.com/OSUOSC/resources
+* https://github.com/shiv4nsh/awesome-computer-science-resources
+* https://github.com/rafaels88/software-development-resources
+* https://github.com/jbmoelker/progressive-enhancement-resources
+* https://github.com/darkf/cs-resources
+* https://github.com/jesselpalmer/awesome-engineering-managers-handbook
+* https://github.com/dustinmm80/devops_resources
+* https://github.com/wtsxDev/reverse-engineering
+* https://github.com/moimikey/awesome-devtools
 
 Personal interest...:
 * https://github.com/briatte/awesome-network-analysis
@@ -76,3 +104,10 @@ Personal interest...:
 * https://github.com/awkward/awesome-netherlands-events
 * https://github.com/fdivrp/awesome-reversing
 * https://github.com/kiloreux/awesome-robotics
+* https://github.com/rshipp/awesome-malware-analysis
+* https://github.com/veggiemonk/awesome-docker
+* https://github.com/ujjwalkarn/Machine-Learning-Tutorials
+* https://github.com/wtsxDev/Fuzzing-resources
+* https://github.com/hslatman/awesome-threat-intelligence
+* https://github.com/vsergiu/firebase-resources
+* https://github.com/edobashira/speech-language-processing
