@@ -36,6 +36,10 @@ Shortlisted from a search under "list resources" (gave 2100+ entries):
 * https://github.com/Siddharth11/Colorful
 * https://github.com/gauravmehla/Developers-Arsenal-2017
 * https://github.com/dargaCode/WebDevStudyResources
+* https://github.com/chinjon/coding-resources
+* https://github.com/daylerees/laravel-resources
+* https://github.com/ServerlessHeroes/serverless-resources
+* https://github.com/gregjw/ui-ux
 
 Interviews and Learn Programming:
 * https://github.com/davidhampgonsalves/interview-resources
@@ -56,3 +60,4 @@ Personal interest...:
 * https://github.com/jtoy/awesome-tensorflow
 * https://github.com/shashankg7/Deep-Learning-for-NLP-Resources
 * https://github.com/kjw0612/awesome-deep-vision
+* https://github.com/woop/awesome-quantified-self
