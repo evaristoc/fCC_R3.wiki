@@ -111,3 +111,6 @@ Personal interest...:
 * https://github.com/hslatman/awesome-threat-intelligence
 * https://github.com/vsergiu/firebase-resources
 * https://github.com/edobashira/speech-language-processing
+
+Others:
+* https://speakerdeck.com/gousiosg/mining-github-for-fun-and-profit
