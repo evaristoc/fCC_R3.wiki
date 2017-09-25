@@ -34,6 +34,7 @@ Shortlisted from a search under "list resources" (gave 2100+ entries):
 * https://github.com/Ibrahim-Islam/dev-resource
 * https://github.com/TheJambo/awesome-testing
 * https://github.com/Siddharth11/Colorful
+* https://github.com/gauravmehla/Developers-Arsenal-2017
 
 Interviews and Learn Programming:
 * https://github.com/davidhampgonsalves/interview-resources
@@ -41,6 +42,7 @@ Interviews and Learn Programming:
 * https://github.com/Michael0x2a/curated-programming-resources
 * https://github.com/maidoesthings/resources
 * https://github.com/lnishan/awesome-competitive-programming
+* https://github.com/rajikaimal/awesome-express
 
 Personal interest...:
 * https://github.com/briatte/awesome-network-analysis
@@ -51,3 +53,5 @@ Personal interest...:
 * https://github.com/guillaume-chevalier/Awesome-Deep-Learning-Resources
 * https://github.com/tyrollins/R-Resources
 * https://github.com/jtoy/awesome-tensorflow
+* https://github.com/shashankg7/Deep-Learning-for-NLP-Resources
+* https://github.com/kjw0612/awesome-deep-vision
