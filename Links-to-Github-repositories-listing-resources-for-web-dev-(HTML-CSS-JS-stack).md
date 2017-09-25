@@ -112,6 +112,7 @@ Personal interest...:
 * https://github.com/vsergiu/firebase-resources
 * https://github.com/edobashira/speech-language-processing
 
-Others:
+Mining Github:
 * https://speakerdeck.com/gousiosg/mining-github-for-fun-and-profit
 * https://www.safaribooksonline.com/library/view/mining-the-social/9781449368180/ch07.html
+* https://www.novoda.com/blog/github-data-mining-101/
