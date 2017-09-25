@@ -114,3 +114,4 @@ Personal interest...:
 
 Others:
 * https://speakerdeck.com/gousiosg/mining-github-for-fun-and-profit
+* https://www.safaribooksonline.com/library/view/mining-the-social/9781449368180/ch07.html
