@@ -1,4 +1,4 @@
-Under a search of "list resources" (2100+ entries):
+Shortlisted from a search under "list resources" (gave 2100+ entries):
 * https://github.com/hongkongjs/resources
 * https://github.com/sorrycc/awesome-javascript
 * https://github.com/sindresorhus/awesome-nodejs
@@ -22,10 +22,19 @@ Under a search of "list resources" (2100+ entries):
 * https://github.com/ooade/awesome-preact
 * https://github.com/timmy3131/design-resource
 * https://github.com/passy/awesome-purescript
+* https://github.com/fliptheweb/motion-ui-design
+* https://github.com/Granze/awesome-polymer
 * 
 
-Interviews:
+Interviews and Learn Programming:
 * https://github.com/davidhampgonsalves/interview-resources
+* https://github.com/ahmadnassri/awesome-startup-resources
+* https://github.com/Michael0x2a/curated-programming-resources
 
 Others in the same list:
 * https://github.com/lnishan/awesome-competitive-programming
+
+Personal interest...:
+* https://github.com/briatte/awesome-network-analysis
+* https://github.com/grahamjenson/list_of_recommender_systems
+* https://github.com/stepthom/text_mining_resources
