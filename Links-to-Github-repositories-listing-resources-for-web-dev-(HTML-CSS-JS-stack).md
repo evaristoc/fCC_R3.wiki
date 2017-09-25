@@ -24,17 +24,30 @@ Shortlisted from a search under "list resources" (gave 2100+ entries):
 * https://github.com/passy/awesome-purescript
 * https://github.com/fliptheweb/motion-ui-design
 * https://github.com/Granze/awesome-polymer
-* 
+* https://github.com/ianstormtaylor/awesome-heroku
+* https://github.com/omgmog/uxofvr.com
+* https://github.com/abhimanyu003/Laravel-Resources
+* https://github.com/dmytroyarmak/frontend-dev-resources
+* https://github.com/chubin/awesome-console-services
+* https://github.com/josephrexme/frontend-heroes
+* https://github.com/DesignationLabs/MegaListofResources
+* https://github.com/Ibrahim-Islam/dev-resource
+* https://github.com/TheJambo/awesome-testing
+* https://github.com/Siddharth11/Colorful
 
 Interviews and Learn Programming:
 * https://github.com/davidhampgonsalves/interview-resources
 * https://github.com/ahmadnassri/awesome-startup-resources
 * https://github.com/Michael0x2a/curated-programming-resources
-
-Others in the same list:
+* https://github.com/maidoesthings/resources
 * https://github.com/lnishan/awesome-competitive-programming
 
 Personal interest...:
 * https://github.com/briatte/awesome-network-analysis
 * https://github.com/grahamjenson/list_of_recommender_systems
 * https://github.com/stepthom/text_mining_resources
+* https://github.com/benmarks/magento-resources
+* https://github.com/aleron75/mageres
+* https://github.com/guillaume-chevalier/Awesome-Deep-Learning-Resources
+* https://github.com/tyrollins/R-Resources
+* https://github.com/jtoy/awesome-tensorflow
