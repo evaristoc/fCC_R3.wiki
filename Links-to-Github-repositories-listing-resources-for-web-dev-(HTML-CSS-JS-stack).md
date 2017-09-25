@@ -49,7 +49,7 @@ Shortlisted from a search under "list resources" (gave 2100+ entries):
 * https://github.com/rafaelducati/Resources
 * https://github.com/candelibas/awesome-ionic
 * https://github.com/JamesLavin/my_tech_resources
-[pag. 15]
+* [pag. 15]
 
 Interviews and Learn Programming:
 * https://github.com/davidhampgonsalves/interview-resources
