@@ -1,4 +1,4 @@
-Shortlisted from a search under "list resources" (gave 2100+ entries):
+Shortlisted from a search under "list resources" (gave 2200+ entries):
 * https://github.com/hongkongjs/resources
 * https://github.com/sorrycc/awesome-javascript
 * https://github.com/sindresorhus/awesome-nodejs
